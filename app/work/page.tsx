@@ -5,7 +5,7 @@ import { BiLogoGithub } from "react-icons/bi";
 import { CgExternal } from "react-icons/cg";
 import { BsArrowLeft } from "react-icons/bs";
 import projectsData from "../data/projects.json";
-import { spawn } from "child_process";
+//import { spawn } from "child_process";
 
 const page = () => {
   const { projects } = projectsData;

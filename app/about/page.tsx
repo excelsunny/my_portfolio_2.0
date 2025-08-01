@@ -44,26 +44,6 @@ const page = () => {
               </p>
             </div>
           </div>
-
-          <div className="space-y-4">
-            <h2 className="text-2xl bg-clip-text font-bold text-transparent bg-gradient-to-r from-emerald-400 via-sky-300 to blue-500">
-              Professional Experience
-            </h2>
-            <div className="space-y-4">
-              <div>
-                <p className="font-medium">Senior Web Developer</p>
-                <p className="text-neutral-500">Company 1, 2022-2024</p>
-              </div>
-              <div>
-                <p className="font-medium">Senior Web Developer</p>
-                <p className="text-neutral-500">Company 2, 2024-2025</p>
-              </div>
-              <div>
-                <p className="font-medium">Senior Web Developer</p>
-                <p className="text-neutral-500">Company 3, 2025-present</p>
-              </div>
-            </div>
-          </div>
         </div>
       </main>
     </div>

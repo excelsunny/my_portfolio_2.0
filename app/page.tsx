@@ -40,9 +40,9 @@ export default function Home() {
             Web Developer
           </h3>
           <p className="text-pretty tracking-tight mt-3 text-neutral-300">
-            Hello, it's Excel. I'm a Web Developer whose main goal is bringing
-            ideas to live, delivering it with excellence! Currently working on
-            my own projects{" "}
+            Hello, it&apos;s Excel. I&apos;m a Web Developer whose main goal is
+            bringing ideas to live, delivering it with excellence! Currently
+            working on my own projects{" "}
             <Link
               href="/contact"
               className="text-xl font-bold mt-2 bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 via-sky-300 to-blue-500 font-bold opacity-90 hover:opacity-100 transition-opacity"
@@ -65,18 +65,10 @@ export default function Home() {
             </Link>
 
             <Link
-              href="/work"
-              className="w-1/2 border bg-black/30 border-gray-700/40 flex group items-center justify-between p-3 cursor-pointer transition-colors duration-200 ease-linear hover:bg-zinc-800/40 rounded-lg"
-            >
-              <span>Work</span>
-              <BiChevronRight className="mr-5 text-2xl translate-x-0 group-hover:opacity-100 transition-all duration-200"></BiChevronRight>
-            </Link>
-
-            <Link
               href="/skills"
               className="w-1/2 border bg-black/30 border-gray-700/40 flex group items-center justify-between p-3 cursor-pointer transition-colors duration-200 ease-linear hover:bg-zinc-800/40 rounded-lg"
             >
-              <span>Skils</span>
+              <span>Skills</span>
               <BiChevronRight className="mr-5 text-2xl translate-x-0 group-hover:opacity-100 transition-all duration-200"></BiChevronRight>
             </Link>
 

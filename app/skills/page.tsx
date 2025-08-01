@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { BsArrowLeft } from "react-icons/bs";
 import skillsData from "../data/skills.json";
-import { Divide } from "lucide-react";
+//import { Divide } from "lucide-react";
 const page = () => {
   return (
     <div className="min-h-screen flex items-center justify-center">
