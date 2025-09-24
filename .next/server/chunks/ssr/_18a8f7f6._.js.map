@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/HP/Documents/nextjs-portfolio-starter-main/app/page.tsx"],"sourcesContent":["import Link from \"next/link\";\nimport { Button } from \"@/components/ui/button\";\nimport {\n  BiBuilding,\n  BiChevronRight,\n  BiLogoGithub,\n  BiLogoInstagram,\n  BiLogoTiktok,\n  BiLogoYoutube,\n} from \"react-icons/bi\";\nimport { HiArrowDown } from \"react-icons/hi\";\n\nexport default function Home() {\n  return (\n    <div className=\"min-h-screen flex items-center justify-center\">\n      <main\n        className=\"w-full max-w-xl m-3 md:m-8 z-50 space-y-8\n      border border-gray-700/50 rounded-xl p-5 sm:p-10\n      backdrop-blur-xl bg-black/80\"\n      >\n        <div className=\"flex sm:flex-row sm:justify-between sm:items-center flex-col-reverse items-start gap-3 sm:gap-10\"></div>\n        <div className=\"flex items-center gap-3\">\n          <BiBuilding className=\"w-5 h-5\" />\n          <h3 className=\"text-gray-400\">Abuja, Nigeria</h3>\n        </div>\n      </main>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;AAEA;;;AAUe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YACC,WAAU;;8BAIV,8OAAC;oBAAI,WAAU;;;;;;8BACf,8OAAC;oBAAI,WAAU;;sCACb,8OAAC,8IAAA,CAAA,aAAU;4BAAC,WAAU;;;;;;sCACtB,8OAAC;4BAAG,WAAU;sCAAgB;;;;;;;;;;;;;;;;;;;;;;;AAKxC","debugId":null}}]
+}
