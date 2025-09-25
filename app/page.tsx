@@ -40,9 +40,9 @@ export default function Home() {
             Web Developer
           </h3>
           <p className="text-pretty tracking-tight mt-3 text-neutral-300">
-            Hello, it&apos;s Excel. I&apos;m a Web Developer whose main goal is
-            bringing ideas to live, delivering it with excellence! Currently
-            working on my own projects{" "}
+            Hello, My name is Excel. I am a Front-end Web Developer. I am
+            passionate about delivering visually appealing and user-friendly
+            websites with excellence✨ Currently working on my own projects{" "}
             <Link
               href="/contact"
               className="text-xl font-bold mt-2 bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 via-sky-300 to-blue-500 font-bold opacity-90 hover:opacity-100 transition-opacity"
